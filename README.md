@@ -61,3 +61,43 @@ Once you have completed both items above, you will need to submit the link to yo
 ## Lab Resources
 - [W3 Schools SQL tutorial](https://www.w3schools.com/sql/)
 - [Make a ReadMe file Web-based Editor](https://www.makeareadme.com/)
+
+
+# My Assignment 2 - Database Design Process from start to finish using MySQL Workbench
+
+## Deliverable 1: Problem Domain and Business Rules
+
+### Problem Domain
+A university Advancement office raises money from alumni, parents, and friends. This database tracks who gives, how much, to which fund, and during which campaign, and which gift officer manages each donor relationship. The purpose of the database is to answer questions such as "How much did each campaign raise?" and "Which funds receive the most support?" so staff can report on fundraising progress.
+
+### Entities
+
+| Entity | Purpose | Key Attributes |
+|---|---|---|
+| **Fundraiser** | Gift officers who manage donor relationships | fundraiser_id, first_name, last_name, email, hire_date |
+| **Donor** | Individuals who give to the university | donor_id, fundraiser_id, first_name, last_name, email, primary_donor_type (Alumni/Parent/Friend), all_donor_type (Alumni/Parent/Friend), class_year |
+| **Campaign** | A fundraising marketing campaign within a specific time frame | campaign_id, campaign_name, start_date, end_date, goal_amount |
+| **Fund** | A Designation that gifts can support for a specific purpose (e.g. Specific Scholarships) | fund_id, fund_name, fund_type, is_active |
+| **Gift** | A single donation made by a donor | gift_id, donor_id, campaign_id, gift_date, total_amount, payment_method |
+| **Gift_Designation** | Splits a gift across one or more funds | gift_id, fund_id, designated_amount |
+
+### Relationships
+
+1. One <ins>**FUNDRAISER**</ins> <ins>manages</ins> zero to many **DONOR** records, and each **DONOR** is <ins>managed</ins> by zero or one **FUNDRAISER**.
+2. One **DONOR** <ins>makes</ins> zero to many **GIFT** records, and each **GIFT** is <ins>made</ins> by one and only one **DONOR**.
+3. One **GIFT** <ins>has</ins> one to many **GIFT_DESIGNATION** records, and each **GIFT_DESIGNATION** <ins>belongs</ins> to one and only one **GIFT**.
+4. One **FUND** <ins>receives</ins> zero to many **GIFT_DESIGNATION** records, and each **GIFT_DESIGNATION** is <ins>directed</ins> to one and only one **FUND**.
+
+### Business Rules
+- Every gift must have a donor, a date, and an amount greater than $0.
+- A gift must be designated to at least one fund, and designated amounts should add up to the gift's total.
+- Donor email is unique.
+- A campaign's end date should be after its start date.
+
+### Assumptions
+- **Can a donor be both an alumnus and a parent?** Yes. Each donor must pick exactly one primary_donor_type (Alumni/Parent/Friend) and can have many types listed in all_donor_types (e.g., "Alumni, Parent").
+- **Can a donor have more than one gift officer?** No, each donor has one gift officer only. If a new gift officer is assigned, the old one is overwritten on. 
+- **Can a donor give without a campaign?** Yes. A donor can give for a general purpose, it does NOT have to be tied to a campaign. 
+- **Can a gift go to multiple funds?** Yes, a donor can choose how many funds their gifts go too. 
+
+
