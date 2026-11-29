@@ -65,7 +65,7 @@ Once you have completed both items above, you will need to submit the link to yo
 
 # My Assignment 2 - Database Design Process from start to finish using MySQL Workbench
 
-## Deliverable 1: Problem Domain and Business Rules
+## Deliverable 1: Problem Domain, Entities, Relationships, Business Rules, and Assumptions
 
 ### Problem Domain
 A university Advancement office raises money from alumni, parents, and friends. This database tracks who gives, how much, to which fund, and during which campaign, and which gift officer manages each donor relationship. The purpose of the database is to answer questions such as "How much did each campaign raise?" and "Which funds receive the most support?" so staff can report on fundraising progress.
@@ -100,4 +100,6 @@ A university Advancement office raises money from alumni, parents, and friends. 
 - **Can a donor give without a campaign?** Yes. A donor can give for a general purpose, it does NOT have to be tied to a campaign. 
 - **Can a gift go to multiple funds?** Yes, a donor can choose how many funds their gifts go too. 
 
+## Deliverable 2 - MySQL Workbench ER diagram
 
+![my ER diagram](https://github.com/kpate11/COMP251_assignment2/blob/main/ER%20Diagram.png)
