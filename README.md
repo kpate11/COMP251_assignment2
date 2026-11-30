@@ -134,11 +134,15 @@ A university Advancement office raises money from alumni, parents, and friends. 
 
 ![Q9](https://github.com/kpate11/COMP251_assignment2/blob/main/q9.png)
 
+### SQL for Fund Table
+
 ![Q10](https://github.com/kpate11/COMP251_assignment2/blob/main/q10.png)
 
 ![Q11](https://github.com/kpate11/COMP251_assignment2/blob/main/q11.png)
 
 ![Q12](https://github.com/kpate11/COMP251_assignment2/blob/main/q12.png)
+
+### SQL for Gift Table
 
 ![Q13](https://github.com/kpate11/COMP251_assignment2/blob/main/q13.png)
 
@@ -146,11 +150,15 @@ A university Advancement office raises money from alumni, parents, and friends. 
 
 ![Q15](https://github.com/kpate11/COMP251_assignment2/blob/main/q15.png)
 
+### SQL for Gift Designation Table
+
 ![Q16](https://github.com/kpate11/COMP251_assignment2/blob/main/q16.png)
 
 ![Q17](https://github.com/kpate11/COMP251_assignment2/blob/main/q17.png)
 
 ![Q18](https://github.com/kpate11/COMP251_assignment2/blob/main/q18.png)
+
+### SQL with Joins
 
 ![Q19](https://github.com/kpate11/COMP251_assignment2/blob/main/q19.png)
 
