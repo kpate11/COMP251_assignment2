@@ -103,3 +103,57 @@ A university Advancement office raises money from alumni, parents, and friends. 
 ## Deliverable 2 - MySQL Workbench ER diagram
 
 ![my ER diagram](https://github.com/kpate11/COMP251_assignment2/blob/main/ER%20Diagram.png)
+
+## Deliverable 3 - SQL Syntax and Output
+
+### SQL File
+
+- [My SQL File](https://github.com/kpate11/COMP251_assignment2/blob/main/assignment2.sql)
+
+### SQL for Fundraiser Table
+
+![Q1](https://github.com/kpate11/COMP251_assignment2/blob/main/q1.png)
+
+![Q2](https://github.com/kpate11/COMP251_assignment2/blob/main/q2.png)
+
+![Q3](https://github.com/kpate11/COMP251_assignment2/blob/main/q3.png)
+
+### SQL for Donor Table
+
+![Q4](https://github.com/kpate11/COMP251_assignment2/blob/main/q4.png)
+
+![Q5](https://github.com/kpate11/COMP251_assignment2/blob/main/q5.png)
+
+![Q6](https://github.com/kpate11/COMP251_assignment2/blob/main/q6.png)
+
+### SQL for Campaign Table
+
+![Q7](https://github.com/kpate11/COMP251_assignment2/blob/main/q7.png)
+
+![Q8](https://github.com/kpate11/COMP251_assignment2/blob/main/q8.png)
+
+![Q9](https://github.com/kpate11/COMP251_assignment2/blob/main/q9.png)
+
+![Q10](https://github.com/kpate11/COMP251_assignment2/blob/main/q10.png)
+
+![Q11](https://github.com/kpate11/COMP251_assignment2/blob/main/q11.png)
+
+![Q12](https://github.com/kpate11/COMP251_assignment2/blob/main/q12.png)
+
+![Q13](https://github.com/kpate11/COMP251_assignment2/blob/main/q13.png)
+
+![Q14](https://github.com/kpate11/COMP251_assignment2/blob/main/q14.png)
+
+![Q15](https://github.com/kpate11/COMP251_assignment2/blob/main/q15.png)
+
+![Q16](https://github.com/kpate11/COMP251_assignment2/blob/main/q16.png)
+
+![Q17](https://github.com/kpate11/COMP251_assignment2/blob/main/q17.png)
+
+![Q18](https://github.com/kpate11/COMP251_assignment2/blob/main/q18.png)
+
+![Q19](https://github.com/kpate11/COMP251_assignment2/blob/main/q19.png)
+
+![Q20](https://github.com/kpate11/COMP251_assignment2/blob/main/q20.png)
+
+![Q21](https://github.com/kpate11/COMP251_assignment2/blob/main/q21.png)
